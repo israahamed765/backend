@@ -1,0 +1,18 @@
+{
+  "extends": "@strapi/typescript-utils/config/tsconfig.back.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "."
+  },
+  "include": ["./", "src/**/*.ts", "types/**/*.ts"],
+  "exclude": [
+    "node_modules/",
+    "build/",
+    "dist/",
+    ".cache/",
+    ".tmp/",
+    "src/admin/",
+    "**/*.test.ts",
+    "src/**/admin/**"
+  ]
+}
